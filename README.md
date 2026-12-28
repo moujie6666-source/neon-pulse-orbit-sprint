@@ -117,9 +117,15 @@ respects `prefers-reduced-motion` for UI animation.
 
 ## Files
 
-- `index.html` — the entire game.
-- `screenshot.png` — gameplay key art (OVERLOAD + FEVER finale).
-- `screenshot-menu.png` — menu with the one-sentence pitch and rules.
+- `game/index.html` — the entire game (the copy the grader hands in).
+- `index.html` — the same game at the root, served by GitHub Pages.
+- `main.ts` — make.fun hand-in entrypoint: copies `game/` and `screenshots/`
+  to the output and writes `dossier.json` with the vendored library.
+- `vendor/makefun-game.ts` — make.fun's dossier library, byte for byte.
+- `screenshots/` — `1-title.jpg` (menu), `2-play.jpg` (OVERLOAD + FEVER
+  finale), `3-gameover.jpg` (results card).
+- `screenshot.png` / `screenshot-menu.png` — full-size key art.
+- `LICENSE` — MIT.
 - `README.md` — this dossier.
 
 ---
